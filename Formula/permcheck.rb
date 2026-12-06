@@ -1,7 +1,7 @@
 class Permcheck < Formula
   desc "PreToolUse permission engine for Claude Code"
   homepage "https://github.com/saleem-mirza/marketplace"
-  version "0.1.23"
+  version "0.1.24"
   license "Apache-2.0"
 
   # Binaries are published as release assets on this public tap repo,
@@ -10,11 +10,11 @@ class Permcheck < Formula
   on_macos do
     on_arm do
       url "https://github.com/saleem-mirza/homebrew-tap/releases/download/v#{version}/permcheck-darwin-arm64"
-      sha256 "1b17cd75f60aea5b9b73c7039a58e65496e02840aefd5881b394cb0f1041ceb8"
+      sha256 "41b8935b005750b0b7febb3c990cc8de69ac2015c16d13365df4bd1968a67a7b"
     end
     on_intel do
       url "https://github.com/saleem-mirza/homebrew-tap/releases/download/v#{version}/permcheck-darwin-x64"
-      sha256 "5f69fa88034ea2a9d33c61b2d28fcadebc9ad2158112fcef03fd1eb3fe7534ec"
+      sha256 "a8adcc168fa9e0b8058833850080b2edb86e66b8f64858523c6cef412f07ae6e"
     end
   end
 
